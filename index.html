@@ -3,114 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
     <title>Bakery</title>
 </head>
 
-<style>
-    i{
-        color: white;
-    }
-    a {
-        color: black;
-        text-decoration: none;
-        font-size: larger;
-
-    }
-
-    .welcom {
-        text-align: center;
-        background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpfVbRrNTc17-LT-at62hCMgfK6pCUz9hkrIYKM7DwVA&s=10);
-
-        background-size: 2000px;
-        height: 900px;
-        width: 1890px;
-        background-position-x: center;
-
-
-
-    }
-    .part_welcom {
-        color: white;
-        
-        
-    }
-    ul {
-        list-style: none;
-    }
-
-    .part_of_our_baking {
-        text-align: center;
-    }
-    .end_footer {
-        background-color:rgb(122, 90, 7);
-    }
-    .end_of_end_footer {
-        background-color:rgb(53, 53, 53);
-        text-align: center;
-    }
-    .part_who {
-        text-align: right;
-    }
-    .one , .two {
-        color: white;
-        background-color: transparent;
-        border: 3px solid white;
-        width: 10%;
-        height: 40px;
-        padding: 10px;
-        margin: 5px;
-    }
-    .one {
-        background-color: white;
-        color: black;
-        font-style: italic;
-        font-size: large;
-    }
-
-    .who_we_are {
-        text-align: center;
-    }
-    .breads , .cookies , .bagles {
-        text-align: center;
-    }
-
-
-
-    
-    
-</style>
 <body>
     
 
 
     <nav>
-        <img src="https://ziad-mohammed-ezzat1712.github.io/Bakery/images/bakery-color.png" alt="Bakery" height="35"><br>
+        <img class="img_nav" src="https://ziad-mohammed-ezzat1712.github.io/Bakery/images/bakery-color.png" alt="Bakery" height="35"><br>
 
        <div class="part_nav">
 
-        <ul>
-            <li>
-                <a href="#">Home</a>
-            </li>
-                <a href="#">About</a>
-            <li>
-                <a href="#">Our Offer</a>
-            </li>
+        
 
-            <li>
-                <a href="#">Gallery</a>
-            </li>
+                <a class="home" href="#">Home</a>
 
-            <li>
-                <a href="#">Blog</a>
-            </li>
+                <a class="about" href="#">About</a>
 
-            <li>
-                <a href="#">Contact
-            </li>
+                <a class="our_offer" href="#">Our Offer</a>
 
 
-        </ul>
+
+                <a class="gallery" href="#">Gallery</a>
+
+
+
+                <a class="blog" href="#">Blog</a>
+
+
+
+                <a class="contact" href="#">Contact
+
+
+
+        
 
        </div>
     </nav>
@@ -144,7 +72,7 @@
     </div><br><br>
 
     <div class="who_we_are">
-        <img src="https://ziad-mohammed-ezzat1712.github.io/Bakery/images/alexandru-stavrica.jpg" alt="Bakery" height="600">
+        <img class="img_who" src="https://ziad-mohammed-ezzat1712.github.io/Bakery/images/alexandru-stavrica.jpg" alt="Bakery" height="600">
 
 
       <div class="part_who">
@@ -199,13 +127,13 @@
         </div>
 
       <div class="breads">
-        <img src="https://ziad-mohammed-ezzat1712.github.io/Bakery/images/ben-garratt.jpg" alt="Bakery" height="400"> <h1>Superior Breads</h1><br>
+        <img src="https://ziad-mohammed-ezzat1712.github.io/Bakery/images/ben-garratt.jpg" alt="Bakery" height="400"> <h1>Superior Breads</h1>
 
       </div>
 
 
       <div class="bagles">
-        <img src="https://ziad-mohammed-ezzat1712.github.io/Bakery/images/stas-ovsky.jpg" alt="Bakery" height="400"> <h1>Bagles</h1><br>
+        <img src="https://ziad-mohammed-ezzat1712.github.io/Bakery/images/stas-ovsky.jpg" alt="Bakery" height="400"> <h1>Bagles</h1>
 
       </div>
 
@@ -236,8 +164,9 @@
             </b>
         </ul><br><br><br>
 
-        <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d1728.3168701266418!2d31.257843000000005!3d29.961212000000003!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14584782ead906cd%3A0x6feb36b41789dfff!2sRoute%20academy!5e0!3m2!1sar!2seg!4v1786232807380!5m2!1sar!2seg" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-
+        <div class="iframee">
+           <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d1728.3168701266418!2d31.257843000000005!3d29.961212000000003!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14584782ead906cd%3A0x6feb36b41789dfff!2sRoute%20academy!5e0!3m2!1sar!2seg!4v1786232807380!5m2!1sar!2seg" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
         <div class="end_footer">
             <h1>About us</h1><br>
             <p>I am text block. Click edit button to change this text. <br>Lorem ipsum dolor sit amet, consectetur. <br>I am text block. Click edit button to change this text. <br>Lorem ipsum dolor sit amet, <br>consectetur. <br><br>
