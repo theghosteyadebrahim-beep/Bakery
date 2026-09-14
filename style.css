@@ -1,4 +1,8 @@
 
+    body {
+        overflow-x: hidden;
+    }
+    
     i{
         color: white;
     }
@@ -13,9 +17,9 @@
         text-align: center;
         background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpfVbRrNTc17-LT-at62hCMgfK6pCUz9hkrIYKM7DwVA&s=10);
 
-        background-size: 2000px;
+        background-size: cover;
         height: 900px;
-        width: 1890px;
+
 
 
 
@@ -87,7 +91,6 @@
         position: sticky;
         top: 0;
     }
-
 
     .part_nav {
         text-align: center;
